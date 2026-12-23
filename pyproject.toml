@@ -52,9 +52,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/EnergyQuantResearch/RL-ADN"
-Documentation = "https://github.com/EnergyQuantResearch/RL-ADN/wiki"
-Repository = "https://github.com/EnergyQuantResearch/RL-ADN"
+Homepage = "https://github.com/ShengrenHOU/RL-ADN"
+Documentation = "https://github.com/ShengrenHOU/RL-ADN/wiki"
+Repository = "https://github.com/ShengrenHOU/RL-ADN"
 
 [tool.setuptools]
 include-package-data = true
