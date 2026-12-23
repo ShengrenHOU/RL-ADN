@@ -146,4 +146,15 @@ The library was originally released alongside the RL-ADN research paper on optim
 
 ## More Detail
 
-For tutorial-style material, see the project [wiki](https://github.com/EnergyQuantResearch/RL-ADN/wiki).
+For tutorial-style material, see the project [wiki](https://github.com/ShengrenHOU/RL-ADN/wiki).
+
+## TU Delft PhD Thesis Open-Source Suite
+
+This repository is part of the open-source code suite accompanying Shengren Hou's TU Delft PhD dissertation, *Deep Reinforcement Learning Based Optimal Distribution Networks Operation* ([DOI: 10.4233/uuid:e47b3b57-b183-4ef7-a5cc-30773cd8c957](https://doi.org/10.4233/uuid:e47b3b57-b183-4ef7-a5cc-30773cd8c957)):
+
+| Thesis Component | Repository | Focus |
+| --- | --- | --- |
+| Baseline DRL Benchmark (ISGT Europe 2022) | [DRL-for-Energy-Systems-Optimal-Scheduling](https://github.com/ShengrenHOU/DRL-for-Energy-Systems-Optimal-Scheduling) | Fair comparison of DDPG, TD3, SAC, and PPO for energy system scheduling |
+| Ch.2 — MIP-DQN (IJEPES 2023) | [Optimal-Energy-System-Scheduling-Combining-MIP-and-DRL](https://github.com/ShengrenHOU/Optimal-Energy-System-Scheduling-Combining-Mixed-Integer-Programming-and-Deep-Reinforcement-Learning) | Constraint-aware DRL via MILP reformulation of ReLU Q-networks |
+| Ch.4 — DF-SRL (MPCE 2024) | [DF-SRL](https://github.com/ShengrenHOU/DF-SRL) | DistFlow safety layer for real-time voltage magnitude regulation |
+| Ch.6 — RL-ADN (Energy and AI 2025) | [RL-ADN](https://github.com/ShengrenHOU/RL-ADN) | High-performance active distribution network DRL environment *(this repo)* |
